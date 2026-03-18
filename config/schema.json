@@ -1,0 +1,39 @@
+{
+    "user_id": {
+        "type": "string",
+        "pattern": "^U[0-9]{3}$",
+        "required": true
+    },
+    "name": {
+        "type": "string",
+        "min_length": 1,
+        "max_length": 50
+    },
+    "level": {
+        "type": "string",
+        "enum": ["VIP", "普通", "银卡"],
+        "required": false
+    },
+    "product": {
+        "type": "string",
+        "min_length": 1,
+        "max_length": 100
+    },
+    "amount": {
+        "type": "float",
+        "min": 0,
+        "max": 100000
+    },
+    "date": {
+        "type": "date",
+        "format": "YYYY-MM-DD"
+    },
+    "action": {
+        "type": "string",
+        "enum": ["LOGIN", "VIEW", "PURCHASE", "LOGOUT"]
+    },
+    "status": {
+        "type": "string",
+        "enum": ["SUCCESS", "FAIL"]
+    }
+}
