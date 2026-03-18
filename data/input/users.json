@@ -1,0 +1,6 @@
+[
+    {"user_id": "U001", "name": "张三", "level": "VIP"},
+    {"user_id": "U002", "name": "李四", "level": "普通"},
+    {"user_id": "U003", "name": "王五", "level": "VIP"},
+    {"user_id": "U005", "name": "赵六", "level": "银卡"}
+]

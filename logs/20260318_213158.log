@@ -1,0 +1,17 @@
+2026-03-18 21:31:58 | INFO     | main:23 | 系统启动
+2026-03-18 21:31:58 | INFO     | utils:72 | 目录已创建: ./data/output/
+2026-03-18 21:31:58 | INFO     | data_reader:22 | 开始扫描输入目录: ./data/input/
+2026-03-18 21:31:58 | INFO     | data_reader:36 | 成功读取文件: ./data/input/logs.txt, 记录数: 12
+2026-03-18 21:31:58 | INFO     | data_reader:36 | 成功读取文件: ./data/input/sales.csv, 记录数: 6
+2026-03-18 21:31:58 | INFO     | data_reader:36 | 成功读取文件: ./data/input/users.json, 记录数: 4
+2026-03-18 21:31:58 | DEBUG    | utils:91 | 成功读取JSON文件: ./config/schema.json
+2026-03-18 21:31:58 | INFO     | data_fusion:20 | 成功加载Schema配置: ./config/schema.json
+2026-03-18 21:31:58 | INFO     | data_fusion:26 | 开始数据融合...
+2026-03-18 21:31:58 | INFO     | data_fusion:49 | 数据融合完成，共生成 5 条融合记录
+2026-03-18 21:31:58 | INFO     | quality_analyzer:17 | 开始质量分析...
+2026-03-18 21:31:58 | INFO     | quality_analyzer:44 | 质量分析完成
+2026-03-18 21:31:58 | INFO     | report_generator:21 | 开始生成报告...
+2026-03-18 21:31:58 | INFO     | utils:108 | 成功写入JSON文件: ./data/output/quality_report.json
+2026-03-18 21:31:58 | INFO     | utils:124 | 成功写入文本文件: ./data/output/analysis_report.md
+2026-03-18 21:31:58 | INFO     | report_generator:35 | 报告生成完成，共 2 个文件
+2026-03-18 21:31:58 | INFO     | main:77 | 处理完成，耗时: 0.01 秒

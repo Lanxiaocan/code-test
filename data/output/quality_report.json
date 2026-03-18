@@ -1,0 +1,378 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-18 21:36:57",
+    "version": "1.0.0",
+    "system": "多源异构数据融合与质量评估系统"
+  },
+  "read_statistics": {
+    "total_files": 3,
+    "total_records": 22,
+    "by_type": {
+      "txt": 12,
+      "csv": 6,
+      "json": 4
+    },
+    "by_file": {
+      "logs.txt": 12,
+      "sales.csv": 6,
+      "users.json": 4
+    }
+  },
+  "fusion_result": {
+    "total_users": 5,
+    "users": [
+      {
+        "user_id": "U003",
+        "user_info": {
+          "name": "王五",
+          "level": "VIP"
+        },
+        "sales_count": 1,
+        "sales_records": [
+          {
+            "user_id": "U003",
+            "product": "商品A",
+            "amount": "459.00",
+            "date": "2024-01-18",
+            "_source_file": "sales.csv",
+            "_source_type": "csv"
+          }
+        ],
+        "total_amount": 459.0,
+        "logs_count": 2,
+        "logs_records": [
+          {
+            "datetime": "2024-01-18 11:00:00",
+            "date": "2024-01-18",
+            "time": "11:00:00",
+            "user_id": "U003",
+            "action": "LOGIN",
+            "status": "SUCCESS",
+            "_source_file": "logs.txt",
+            "_source_type": "txt",
+            "_line_number": 8
+          },
+          {
+            "datetime": "2024-01-18 11:05:30",
+            "date": "2024-01-18",
+            "time": "11:05:30",
+            "user_id": "U003",
+            "action": "VIEW",
+            "status": "SUCCESS",
+            "_source_file": "logs.txt",
+            "_source_type": "txt",
+            "_line_number": 9
+          }
+        ],
+        "activity_summary": {
+          "login_count": 1,
+          "purchase_count": 0,
+          "view_count": 1,
+          "fail_count": 0,
+          "last_activity": "2024-01-18 11:05:30"
+        }
+      },
+      {
+        "user_id": "U005",
+        "user_info": {
+          "name": "赵六",
+          "level": "银卡"
+        },
+        "sales_count": 0,
+        "sales_records": [],
+        "total_amount": 0.0,
+        "logs_count": 0,
+        "logs_records": [],
+        "activity_summary": {
+          "login_count": 0,
+          "purchase_count": 0,
+          "view_count": 0,
+          "fail_count": 0,
+          "last_activity": null
+        }
+      },
+      {
+        "user_id": "U001",
+        "user_info": {
+          "name": "张三",
+          "level": "VIP"
+        },
+        "sales_count": 2,
+        "sales_records": [
+          {
+            "user_id": "U001",
+            "product": "商品A",
+            "amount": "299.50",
+            "date": "2024-01-15",
+            "_source_file": "sales.csv",
+            "_source_type": "csv"
+          },
+          {
+            "user_id": "U001",
+            "product": "商品C",
+            "amount": "89.90",
+            "date": "2024-01-17",
+            "_source_file": "sales.csv",
+            "_source_type": "csv"
+          }
+        ],
+        "total_amount": 389.4,
+        "logs_count": 5,
+        "logs_records": [
+          {
+            "datetime": "2024-01-15 10:23:45",
+            "date": "2024-01-15",
+            "time": "10:23:45",
+            "user_id": "U001",
+            "action": "LOGIN",
+            "status": "SUCCESS",
+            "_source_file": "logs.txt",
+            "_source_type": "txt",
+            "_line_number": 1
+          },
+          {
+            "datetime": "2024-01-15 10:25:30",
+            "date": "2024-01-15",
+            "time": "10:25:30",
+            "user_id": "U001",
+            "action": "VIEW",
+            "status": "SUCCESS",
+            "_source_file": "logs.txt",
+            "_source_type": "txt",
+            "_line_number": 2
+          },
+          {
+            "datetime": "2024-01-15 10:30:12",
+            "date": "2024-01-15",
+            "time": "10:30:12",
+            "user_id": "U001",
+            "action": "PURCHASE",
+            "status": "SUCCESS",
+            "_source_file": "logs.txt",
+            "_source_type": "txt",
+            "_line_number": 3
+          },
+          {
+            "datetime": "2024-01-17 09:15:33",
+            "date": "2024-01-17",
+            "time": "09:15:33",
+            "user_id": "U001",
+            "action": "LOGIN",
+            "status": "SUCCESS",
+            "_source_file": "logs.txt",
+            "_source_type": "txt",
+            "_line_number": 6
+          },
+          {
+            "datetime": "2024-01-17 09:20:45",
+            "date": "2024-01-17",
+            "time": "09:20:45",
+            "user_id": "U001",
+            "action": "PURCHASE",
+            "status": "SUCCESS",
+            "_source_file": "logs.txt",
+            "_source_type": "txt",
+            "_line_number": 7
+          }
+        ],
+        "activity_summary": {
+          "login_count": 2,
+          "purchase_count": 2,
+          "view_count": 1,
+          "fail_count": 0,
+          "last_activity": "2024-01-17 09:20:45"
+        }
+      },
+      {
+        "user_id": "U002",
+        "user_info": {
+          "name": "李四",
+          "level": "普通"
+        },
+        "sales_count": 2,
+        "sales_records": [
+          {
+            "user_id": "U002",
+            "product": "商品B",
+            "amount": "158.00",
+            "date": "2024-01-16",
+            "_source_file": "sales.csv",
+            "_source_type": "csv"
+          },
+          {
+            "user_id": "U002",
+            "product": "商品D",
+            "amount": "199.00",
+            "date": "2024-01-19",
+            "_source_file": "sales.csv",
+            "_source_type": "csv"
+          }
+        ],
+        "total_amount": 357.0,
+        "logs_count": 4,
+        "logs_records": [
+          {
+            "datetime": "2024-01-16 14:30:12",
+            "date": "2024-01-16",
+            "time": "14:30:12",
+            "user_id": "U002",
+            "action": "LOGIN",
+            "status": "SUCCESS",
+            "_source_file": "logs.txt",
+            "_source_type": "txt",
+            "_line_number": 4
+          },
+          {
+            "datetime": "2024-01-16 14:35:22",
+            "date": "2024-01-16",
+            "time": "14:35:22",
+            "user_id": "U002",
+            "action": "VIEW",
+            "status": "SUCCESS",
+            "_source_file": "logs.txt",
+            "_source_type": "txt",
+            "_line_number": 5
+          },
+          {
+            "datetime": "2024-01-19 16:45:00",
+            "date": "2024-01-19",
+            "time": "16:45:00",
+            "user_id": "U002",
+            "action": "LOGIN",
+            "status": "SUCCESS",
+            "_source_file": "logs.txt",
+            "_source_type": "txt",
+            "_line_number": 10
+          },
+          {
+            "datetime": "2024-01-19 16:50:15",
+            "date": "2024-01-19",
+            "time": "16:50:15",
+            "user_id": "U002",
+            "action": "PURCHASE",
+            "status": "SUCCESS",
+            "_source_file": "logs.txt",
+            "_source_type": "txt",
+            "_line_number": 11
+          }
+        ],
+        "activity_summary": {
+          "login_count": 2,
+          "purchase_count": 1,
+          "view_count": 1,
+          "fail_count": 0,
+          "last_activity": "2024-01-19 16:50:15"
+        }
+      },
+      {
+        "user_id": "U004",
+        "user_info": {},
+        "sales_count": 1,
+        "sales_records": [
+          {
+            "user_id": "U004",
+            "product": "商品B",
+            "amount": "320.00",
+            "date": "2024-01-20",
+            "_source_file": "sales.csv",
+            "_source_type": "csv"
+          }
+        ],
+        "total_amount": 320.0,
+        "logs_count": 1,
+        "logs_records": [
+          {
+            "datetime": "2024-01-20 08:30:00",
+            "date": "2024-01-20",
+            "time": "08:30:00",
+            "user_id": "U004",
+            "action": "LOGIN",
+            "status": "FAIL",
+            "_source_file": "logs.txt",
+            "_source_type": "txt",
+            "_line_number": 12
+          }
+        ],
+        "activity_summary": {
+          "login_count": 1,
+          "purchase_count": 0,
+          "view_count": 0,
+          "fail_count": 1,
+          "last_activity": "2024-01-20 08:30:00"
+        }
+      }
+    ],
+    "truncated": false,
+    "total_count": 5
+  },
+  "quality_analysis": {
+    "analysis_time": "2026-03-18 21:36:57",
+    "summary": {
+      "total_source_files": 3,
+      "total_raw_records": 22,
+      "total_fused_users": 5,
+      "quality_score": 98.0,
+      "missing_rate": 0.0,
+      "duplicate_count": 0,
+      "format_error_count": 0,
+      "issue_count": 2,
+      "issues_by_severity": {
+        "medium": 2
+      }
+    },
+    "raw_data_quality": {
+      "./data/input/logs.txt": {
+        "record_count": 12,
+        "missing_rate": 0.0,
+        "missing_count": 0,
+        "total_fields": 72,
+        "duplicate_count": 0,
+        "format_errors": 0
+      },
+      "./data/input/sales.csv": {
+        "record_count": 6,
+        "missing_rate": 0.0,
+        "missing_count": 0,
+        "total_fields": 24,
+        "duplicate_count": 0,
+        "format_errors": 0
+      },
+      "./data/input/users.json": {
+        "record_count": 4,
+        "missing_rate": 0.0,
+        "missing_count": 0,
+        "total_fields": 12,
+        "duplicate_count": 0,
+        "format_errors": 0
+      }
+    },
+    "fused_data_quality": {
+      "total_users": 5,
+      "complete_profiles": 4,
+      "incomplete_profiles": 1,
+      "profile_completeness": 80.0,
+      "avg_sales_per_user": 1.2,
+      "avg_logs_per_user": 2.4,
+      "total_sales_records": 6,
+      "total_log_records": 12
+    },
+    "issues": [
+      {
+        "type": "missing_user_info",
+        "severity": "medium",
+        "user_id": "U004",
+        "description": "用户 U004 缺少用户画像信息"
+      },
+      {
+        "type": "login_failure",
+        "severity": "medium",
+        "user_id": "U004",
+        "description": "用户 U004 有 1 次登录失败"
+      }
+    ],
+    "recommendations": [
+      "建议补充 1 个用户的画像信息",
+      "建议关注登录失败用户，可能存在账户安全问题"
+    ]
+  }
+}
