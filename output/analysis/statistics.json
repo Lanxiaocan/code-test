@@ -1,0 +1,348 @@
+{
+  "generated_at": "2026-03-18T21:31:23.589492",
+  "data": {
+    "overall": {
+      "total_records": 39,
+      "total_households": 5,
+      "voltage": {
+        "count": 39,
+        "sum": 8583.6,
+        "mean": 220.09,
+        "min": 218.5,
+        "max": 221.2,
+        "std": 0.67
+      },
+      "current": {
+        "count": 39,
+        "sum": 415.2,
+        "mean": 10.65,
+        "min": 0.0,
+        "max": 35.0,
+        "std": 9.77
+      },
+      "active_power": {
+        "count": 39,
+        "sum": 91304.6,
+        "mean": 2341.14,
+        "min": 0.0,
+        "max": 7700.0,
+        "std": 2148.31
+      },
+      "power_factor": {
+        "count": 39,
+        "sum": 37.61,
+        "mean": 0.96,
+        "min": 0.75,
+        "max": 0.97,
+        "std": 0.03
+      },
+      "total_energy_kwh": 91.3,
+      "avg_power_per_record": 2341.14
+    },
+    "by_household": {
+      "H001": {
+        "record_count": 9,
+        "voltage": {
+          "count": 9,
+          "sum": 1981.6,
+          "mean": 220.18,
+          "min": 218.5,
+          "max": 221.2,
+          "std": 0.84
+        },
+        "current": {
+          "count": 9,
+          "sum": 73.8,
+          "mean": 8.2,
+          "min": 2.1,
+          "max": 15.2,
+          "std": 4.69
+        },
+        "active_power": {
+          "count": 9,
+          "sum": 16218.0,
+          "mean": 1802.0,
+          "min": 462.0,
+          "max": 3321.2,
+          "std": 1023.95
+        },
+        "power_factor": {
+          "count": 9,
+          "sum": 8.73,
+          "mean": 0.97,
+          "min": 0.97,
+          "max": 0.97,
+          "std": 0.0
+        },
+        "total_energy_kwh": 16.22,
+        "peak_hours_records": 5,
+        "night_hours_records": 1,
+        "peak_hours_energy": 12.34,
+        "night_hours_energy": 1.76
+      },
+      "H002": {
+        "record_count": 8,
+        "voltage": {
+          "count": 8,
+          "sum": 1760.5,
+          "mean": 220.06,
+          "min": 218.8,
+          "max": 221.0,
+          "std": 0.72
+        },
+        "current": {
+          "count": 8,
+          "sum": 34.4,
+          "mean": 4.3,
+          "min": 1.5,
+          "max": 7.8,
+          "std": 2.16
+        },
+        "active_power": {
+          "count": 8,
+          "sum": 7563.0,
+          "mean": 945.38,
+          "min": 331.5,
+          "max": 1712.1,
+          "std": 473.69
+        },
+        "power_factor": {
+          "count": 8,
+          "sum": 7.76,
+          "mean": 0.97,
+          "min": 0.97,
+          "max": 0.97,
+          "std": 0.0
+        },
+        "total_energy_kwh": 7.56,
+        "peak_hours_records": 5,
+        "night_hours_records": 1,
+        "peak_hours_energy": 5.91,
+        "night_hours_energy": 0.33
+      },
+      "H003": {
+        "record_count": 2,
+        "voltage": {
+          "count": 2,
+          "sum": 440.0,
+          "mean": 220.0,
+          "min": 220.0,
+          "max": 220.0,
+          "std": 0.0
+        },
+        "current": {
+          "count": 2,
+          "sum": 5.0,
+          "mean": 2.5,
+          "min": 0.0,
+          "max": 5.0,
+          "std": 2.5
+        },
+        "active_power": {
+          "count": 2,
+          "sum": 1100.0,
+          "mean": 550.0,
+          "min": 0.0,
+          "max": 1100.0,
+          "std": 550.0
+        },
+        "power_factor": {
+          "count": 2,
+          "sum": 1.72,
+          "mean": 0.86,
+          "min": 0.75,
+          "max": 0.97,
+          "std": 0.11
+        },
+        "total_energy_kwh": 1.1,
+        "peak_hours_records": 0,
+        "night_hours_records": 0,
+        "peak_hours_energy": 0.0,
+        "night_hours_energy": 0.0
+      },
+      "H004": {
+        "record_count": 11,
+        "voltage": {
+          "count": 11,
+          "sum": 2421.5,
+          "mean": 220.14,
+          "min": 218.5,
+          "max": 221.0,
+          "std": 0.8
+        },
+        "current": {
+          "count": 11,
+          "sum": 66.0,
+          "mean": 6.0,
+          "min": 2.0,
+          "max": 12.0,
+          "std": 3.54
+        },
+        "active_power": {
+          "count": 11,
+          "sum": 14503.6,
+          "mean": 1318.51,
+          "min": 440.0,
+          "max": 2622.0,
+          "std": 772.61
+        },
+        "power_factor": {
+          "count": 11,
+          "sum": 10.67,
+          "mean": 0.97,
+          "min": 0.97,
+          "max": 0.97,
+          "std": 0.0
+        },
+        "total_energy_kwh": 14.5,
+        "peak_hours_records": 6,
+        "night_hours_records": 3,
+        "peak_hours_energy": 11.3,
+        "night_hours_energy": 1.66
+      },
+      "H005": {
+        "record_count": 9,
+        "voltage": {
+          "count": 9,
+          "sum": 1980.0,
+          "mean": 220.0,
+          "min": 220.0,
+          "max": 220.0,
+          "std": 0.0
+        },
+        "current": {
+          "count": 9,
+          "sum": 236.0,
+          "mean": 26.22,
+          "min": 15.0,
+          "max": 35.0,
+          "std": 6.73
+        },
+        "active_power": {
+          "count": 9,
+          "sum": 51920.0,
+          "mean": 5768.89,
+          "min": 3300.0,
+          "max": 7700.0,
+          "std": 1480.45
+        },
+        "power_factor": {
+          "count": 9,
+          "sum": 8.73,
+          "mean": 0.97,
+          "min": 0.97,
+          "max": 0.97,
+          "std": 0.0
+        },
+        "total_energy_kwh": 51.92,
+        "peak_hours_records": 5,
+        "night_hours_records": 3,
+        "peak_hours_energy": 33.66,
+        "night_hours_energy": 11.66
+      }
+    },
+    "by_time_period": {
+      "hourly_distribution": {
+        "6": {
+          "record_count": 3,
+          "avg_power": 432.37,
+          "max_power": 462.0,
+          "total_energy": 1.3
+        },
+        "7": {
+          "record_count": 4,
+          "avg_power": 2103.05,
+          "max_power": 5500.0,
+          "total_energy": 8.41
+        },
+        "8": {
+          "record_count": 4,
+          "avg_power": 2500.93,
+          "max_power": 6160.0,
+          "total_energy": 10.0
+        },
+        "9": {
+          "record_count": 2,
+          "avg_power": 3775.6,
+          "max_power": 6600.0,
+          "total_energy": 7.55
+        },
+        "12": {
+          "record_count": 2,
+          "avg_power": 352.95,
+          "max_power": 705.9,
+          "total_energy": 0.71
+        },
+        "18": {
+          "record_count": 4,
+          "avg_power": 3333.53,
+          "max_power": 7040.0,
+          "total_energy": 13.33
+        },
+        "19": {
+          "record_count": 4,
+          "avg_power": 3838.82,
+          "max_power": 7700.0,
+          "total_energy": 15.36
+        },
+        "20": {
+          "record_count": 4,
+          "avg_power": 3587.18,
+          "max_power": 7260.0,
+          "total_energy": 14.35
+        },
+        "0": {
+          "record_count": 3,
+          "avg_power": 2090.43,
+          "max_power": 3960.0,
+          "total_energy": 6.27
+        },
+        "22": {
+          "record_count": 2,
+          "avg_power": 1014.3,
+          "max_power": 1102.5,
+          "total_energy": 2.03
+        },
+        "23": {
+          "record_count": 3,
+          "avg_power": 1798.17,
+          "max_power": 4400.0,
+          "total_energy": 5.39
+        },
+        "10": {
+          "record_count": 1,
+          "avg_power": 1100.0,
+          "max_power": 1100.0,
+          "total_energy": 1.1
+        },
+        "21": {
+          "record_count": 1,
+          "avg_power": 1760.0,
+          "max_power": 1760.0,
+          "total_energy": 1.76
+        },
+        "1": {
+          "record_count": 2,
+          "avg_power": 1871.0,
+          "max_power": 3300.0,
+          "total_energy": 3.74
+        }
+      },
+      "peak_hours": {
+        "record_count": 21,
+        "avg_power": 3010.19,
+        "total_energy": 63.21
+      },
+      "valley_hours": {
+        "record_count": 3,
+        "avg_power": 601.97,
+        "total_energy": 1.81
+      },
+      "night_hours": {
+        "record_count": 8,
+        "avg_power": 1925.97,
+        "total_energy": 15.41
+      }
+    }
+  }
+}
