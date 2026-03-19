@@ -1,0 +1,17 @@
+{
+  "night_hours": {
+    "start": 23,
+    "end": 6,
+    "description": "夜间时段定义"
+  },
+  "high_power_threshold": 5000.0,
+  "voltage_fluctuation_limit": 10.0,
+  "anomaly_score_threshold": 0.75,
+  "consecutive_anomaly_threshold": 3,
+  "peak_hours": {
+    "morning_start": 7,
+    "morning_end": 9,
+    "evening_start": 18,
+    "evening_end": 22
+  }
+}

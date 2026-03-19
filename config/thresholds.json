@@ -1,0 +1,26 @@
+{
+  "voltage": {
+    "min": 198.0,
+    "max": 242.0,
+    "unit": "V"
+  },
+  "current": {
+    "min": 0.0,
+    "max": 60.0,
+    "unit": "A"
+  },
+  "power_factor": {
+    "min": 0.8,
+    "max": 1.0
+  },
+  "active_power": {
+    "min": 0.0,
+    "max": 13200.0,
+    "unit": "W"
+  },
+  "reactive_power": {
+    "min": 0.0,
+    "max": 5000.0,
+    "unit": "var"
+  }
+}

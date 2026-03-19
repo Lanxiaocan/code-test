@@ -1,0 +1,164 @@
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] ============================================================
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 智能电表能耗数据分析系统启动
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 启动时间: 2026-03-18 21:30:05
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] ============================================================
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 成功加载阈值配置 [只读]: ./config\thresholds.json
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 成功加载检测规则 [只读]: ./config\rules.json
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 开始处理文件: meter_data_20240318.csv
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 步骤 1/5: 数据加载
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 开始加载数据文件: ./data/raw\meter_data_20240318.csv
+2026-03-18 21:30:05 [DEBUG] [MeterAnalysis] 表头验证通过，字段: ['household_id', 'timestamp', 'voltage', 'current', 'active_power', 'reactive_power', 'power_factor']
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 数据加载完成: 总行数=45, 有效行数=45, 无效行数=0
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 成功加载 45 条记录
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 步骤 2/5: 数据清洗
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 开始数据清洗...
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 数据清洗完成: 输入=45, 输出=39, 移除=6
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 清洗完成: 39 条有效记录
+2026-03-18 21:30:05 [WARNING] [MeterAnalysis] 移除了 6 条异常记录
+2026-03-18 21:30:05 [WARNING] [MeterAnalysis]   - negative_values: 1
+2026-03-18 21:30:05 [WARNING] [MeterAnalysis]   - zero_voltage: 1
+2026-03-18 21:30:05 [WARNING] [MeterAnalysis]   - power_mismatch: 1
+2026-03-18 21:30:05 [WARNING] [MeterAnalysis]   - statistical_outlier: 3
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 步骤 3/5: 数据校验
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 开始批量校验 39 条记录...
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 校验完成: 总计=39, 有效=35, 警告=3, 无效=1
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 校验完成: 39 条记录
+2026-03-18 21:30:05 [INFO] [MeterAnalysis]   - 有效: 35
+2026-03-18 21:30:05 [INFO] [MeterAnalysis]   - 警告: 3
+2026-03-18 21:30:05 [INFO] [MeterAnalysis]   - 无效: 1
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 步骤 4/5: 数据分析
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 开始分析 39 条数据记录...
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 数据分析完成
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 分析完成:
+2026-03-18 21:30:05 [INFO] [MeterAnalysis]   - 总记录数: 39
+2026-03-18 21:30:05 [INFO] [MeterAnalysis]   - 住户数量: 5
+2026-03-18 21:30:05 [INFO] [MeterAnalysis]   - 总用电量: 91.3 kWh
+2026-03-18 21:30:05 [INFO] [MeterAnalysis]   - 异常记录: 0
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 步骤 5/5: 报告生成
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:05 [INFO] [MeterAnalysis] 开始生成完整分析报告套件...
+2026-03-18 21:30:05 [ERROR] [MeterAnalysis] 生成报告套件失败: 生成JSON报告失败: Object of type datetime is not JSON serializable
+2026-03-18 21:30:05 [ERROR] [MeterAnalysis] 报告生成失败: 生成报告套件失败: 生成JSON报告失败: Object of type datetime is not JSON serializable
+2026-03-18 21:30:05 [ERROR] [MeterAnalysis] 业务异常: 生成报告套件失败: 生成JSON报告失败: Object of type datetime is not JSON serializable
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] ============================================================
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 智能电表能耗数据分析系统启动
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 启动时间: 2026-03-18 21:30:57
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] ============================================================
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 成功加载阈值配置 [只读]: ./config\thresholds.json
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 成功加载检测规则 [只读]: ./config\rules.json
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 开始处理文件: meter_data_20240318.csv
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 步骤 1/5: 数据加载
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 开始加载数据文件: ./data/raw\meter_data_20240318.csv
+2026-03-18 21:30:57 [DEBUG] [MeterAnalysis] 表头验证通过，字段: ['household_id', 'timestamp', 'voltage', 'current', 'active_power', 'reactive_power', 'power_factor']
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 数据加载完成: 总行数=45, 有效行数=45, 无效行数=0
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 成功加载 45 条记录
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 步骤 2/5: 数据清洗
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 开始数据清洗...
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 数据清洗完成: 输入=45, 输出=39, 移除=6
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 清洗完成: 39 条有效记录
+2026-03-18 21:30:57 [WARNING] [MeterAnalysis] 移除了 6 条异常记录
+2026-03-18 21:30:57 [WARNING] [MeterAnalysis]   - negative_values: 1
+2026-03-18 21:30:57 [WARNING] [MeterAnalysis]   - zero_voltage: 1
+2026-03-18 21:30:57 [WARNING] [MeterAnalysis]   - power_mismatch: 1
+2026-03-18 21:30:57 [WARNING] [MeterAnalysis]   - statistical_outlier: 3
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 步骤 3/5: 数据校验
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 开始批量校验 39 条记录...
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 校验完成: 总计=39, 有效=35, 警告=3, 无效=1
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 校验完成: 39 条记录
+2026-03-18 21:30:57 [INFO] [MeterAnalysis]   - 有效: 35
+2026-03-18 21:30:57 [INFO] [MeterAnalysis]   - 警告: 3
+2026-03-18 21:30:57 [INFO] [MeterAnalysis]   - 无效: 1
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 步骤 4/5: 数据分析
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 开始分析 39 条数据记录...
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 数据分析完成
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 分析完成:
+2026-03-18 21:30:57 [INFO] [MeterAnalysis]   - 总记录数: 39
+2026-03-18 21:30:57 [INFO] [MeterAnalysis]   - 住户数量: 5
+2026-03-18 21:30:57 [INFO] [MeterAnalysis]   - 总用电量: 91.3 kWh
+2026-03-18 21:30:57 [INFO] [MeterAnalysis]   - 异常记录: 0
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 步骤 5/5: 报告生成
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:30:57 [INFO] [MeterAnalysis] 开始生成完整分析报告套件...
+2026-03-18 21:30:57 [ERROR] [MeterAnalysis] 生成报告套件失败: 生成JSON报告失败: Object of type datetime is not JSON serializable
+2026-03-18 21:30:57 [ERROR] [MeterAnalysis] 报告生成失败: 生成报告套件失败: 生成JSON报告失败: Object of type datetime is not JSON serializable
+2026-03-18 21:30:57 [ERROR] [MeterAnalysis] 业务异常: 生成报告套件失败: 生成JSON报告失败: Object of type datetime is not JSON serializable
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] ============================================================
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 智能电表能耗数据分析系统启动
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 启动时间: 2026-03-18 21:31:23
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] ============================================================
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 成功加载阈值配置 [只读]: ./config\thresholds.json
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 成功加载检测规则 [只读]: ./config\rules.json
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 开始处理文件: meter_data_20240318.csv
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 步骤 1/5: 数据加载
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 开始加载数据文件: ./data/raw\meter_data_20240318.csv
+2026-03-18 21:31:23 [DEBUG] [MeterAnalysis] 表头验证通过，字段: ['household_id', 'timestamp', 'voltage', 'current', 'active_power', 'reactive_power', 'power_factor']
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 数据加载完成: 总行数=45, 有效行数=45, 无效行数=0
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 成功加载 45 条记录
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 步骤 2/5: 数据清洗
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 开始数据清洗...
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 数据清洗完成: 输入=45, 输出=39, 移除=6
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 清洗完成: 39 条有效记录
+2026-03-18 21:31:23 [WARNING] [MeterAnalysis] 移除了 6 条异常记录
+2026-03-18 21:31:23 [WARNING] [MeterAnalysis]   - negative_values: 1
+2026-03-18 21:31:23 [WARNING] [MeterAnalysis]   - zero_voltage: 1
+2026-03-18 21:31:23 [WARNING] [MeterAnalysis]   - power_mismatch: 1
+2026-03-18 21:31:23 [WARNING] [MeterAnalysis]   - statistical_outlier: 3
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 步骤 3/5: 数据校验
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 开始批量校验 39 条记录...
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 校验完成: 总计=39, 有效=35, 警告=3, 无效=1
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 校验完成: 39 条记录
+2026-03-18 21:31:23 [INFO] [MeterAnalysis]   - 有效: 35
+2026-03-18 21:31:23 [INFO] [MeterAnalysis]   - 警告: 3
+2026-03-18 21:31:23 [INFO] [MeterAnalysis]   - 无效: 1
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 步骤 4/5: 数据分析
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 开始分析 39 条数据记录...
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 数据分析完成
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 分析完成:
+2026-03-18 21:31:23 [INFO] [MeterAnalysis]   - 总记录数: 39
+2026-03-18 21:31:23 [INFO] [MeterAnalysis]   - 住户数量: 5
+2026-03-18 21:31:23 [INFO] [MeterAnalysis]   - 总用电量: 91.3 kWh
+2026-03-18 21:31:23 [INFO] [MeterAnalysis]   - 异常记录: 0
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 步骤 5/5: 报告生成
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] ----------------------------------------
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 开始生成完整分析报告套件...
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] JSON报告已生成: ./output/analysis\cleaned_data.json
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] JSON报告已生成: ./output/analysis\statistics.json
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] JSON报告已生成: ./output/analysis\anomalies.json
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] Markdown报告已生成: ./output/report\analysis_report_20260318.md
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 完整分析报告套件生成完成
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 报告生成完成:
+2026-03-18 21:31:23 [INFO] [MeterAnalysis]   - cleaned_data: ./output/analysis\cleaned_data.json
+2026-03-18 21:31:23 [INFO] [MeterAnalysis]   - statistics: ./output/analysis\statistics.json
+2026-03-18 21:31:23 [INFO] [MeterAnalysis]   - anomalies: ./output/analysis\anomalies.json
+2026-03-18 21:31:23 [INFO] [MeterAnalysis]   - markdown_report: ./output/report\analysis_report_20260318.md
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] ============================================================
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 数据分析流程完成
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] 执行时间: 0.01秒
+2026-03-18 21:31:23 [INFO] [MeterAnalysis] ============================================================
